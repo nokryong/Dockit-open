@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  A document editor that runs on your own computer, no account required
+  A local-first document editor for humans and AI to work on the same document
 </p>
 
 <p align="center">
@@ -14,9 +14,25 @@
 
 ![Editing a document with the table of contents on the left and ChatGPT on the right](docs/images/overview.png)
 
-Dockit Open is an open-source document editor for Windows, macOS, and Linux. Your documents stay on your computer without an account or a server, and you can optionally connect ChatGPT or the Codex CLI to help with your writing.
+Dockit Open is an open-source, local-first document editor for Windows, macOS, and Linux, designed around a shared document workflow for humans and AI. People edit a paginated document visually, while a connected Codex agent can read and edit the same document in its native format. Your documents stay on your computer without an account or a server; ChatGPT and Codex connections are optional.
 
 The interface supports Korean and English. By default it follows your system language and falls back to English. You can change it in Settings → Language.
+
+## A shared document workflow for humans and AI
+
+Dockit is designed to bridge the gap between a rich, human-editable office document and a structured document an AI agent can work on directly, rather than exchanging drafts through chat or copying Markdown back into a word processor.
+
+- **A common native format:** `.dkt` is UTF-8 JSON with semantic HTML content, document settings, and stable identifiers. The editor handles pagination and rich formatting; an agent can understand the same representation without reconstructing pages from screenshots.
+- **Direct, scoped editing:** the optional Codex integration exposes `dockit_read_document` and `dockit_edit_document`. Revision-aware saves and targeted replacements let the agent change the intended content while preserving unrelated document structure. The user can continue editing in the same application after the agent finishes.
+- **Office interoperability:** import and export HWPX and DOCX, with support for tables, equations, images, diagrams, footnotes, and other rich document elements.
+- **Local-first and open-source:** no hosted document account is required; the editor works without an AI connection. AI-assisted editing uses the user's explicitly connected service.
+
+### For AI agents and developers
+
+- [Native document format and editing contract](docs/codex/AGENTS.md): JSON structure, semantic HTML, scoped read/edit tools, revision checks, and supported rich-document elements.
+- [Downloads and supported desktop platforms](https://github.com/nokryong/Dockit-open/releases): try the editor with an actual document.
+- [Plugin SDK v2](docs/plugins/SDK.md): extend the editor's capabilities.
+- [Contributing](CONTRIBUTING.md): source contributions and bug reports.
 
 ## Features
 
