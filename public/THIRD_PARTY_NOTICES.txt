@@ -7,9 +7,9 @@ Dockit Open is licensed under AGPL-3.0-only; see the accompanying LICENSE. The l
 sud-icons is owned by the Dockit product owner and is intentionally excluded from this third-party notice.
 If this summary conflicts with an included license text, the included license text controls for that component.
 
-package-lock.json SHA-256: e4a08b73dc5b9fffb5f3c6e6056012baa470c6fe22a8e552d4c6b3072ee0ea55
-Included non-dev lock entries: 466
-Unique third-party package name/version pairs: 454
+package-lock.json SHA-256: 5b0864f48d2f0443b49f96e859eb6fe17612bbd7a0ba1ec193091a81f0160ed2
+Included non-dev lock entries: 457
+Unique third-party package name/version pairs: 445
 Owner-controlled lock entries excluded from this notice: 1
 Fallback/missing-evidence records: 0
 
@@ -18,7 +18,7 @@ MULTI-LICENSE OPTIONS SELECTED BY DOCKIT
 
 Where a component offers alternative licenses, Dockit uses the following option:
 
-- dompurify@3.4.17: Apache-2.0
+- dompurify@3.5.2: Apache-2.0
 - jszip@3.10.1: MIT
 
 REACT ICONS - ICON PACKS IMPORTED BY DOCKIT
@@ -950,22 +950,6 @@ bessel@1.0.2
   Author: SheetJS
   Included files: LICENSE (db1813fa468c658d60ec3d678535cf40bfdbd98433e29bf8d28136fc688885ca)
 
-big-integer@1.6.52
-  License: Unlicense
-  Source: https://github.com/peterolson/BigInteger.js
-  Evidence: collected
-  Lockfile instances: 1
-  Author: Peter Olson <peter.e.c.olson+npm@gmail.com>
-  Included files: LICENSE (79d0fc44716007dddc375601bca8879ad45bc1165bf9342b7a16572b4f41abe8)
-
-binary@0.3.0
-  License: MIT
-  Source: http://github.com/substack/node-binary
-  Evidence: collected
-  Lockfile instances: 1
-  Author: James Halliday <mail@substack.net> (http://substack.net)
-  Included files: none; package metadata or reviewed override is retained
-
 bl@4.1.0
   License: MIT
   Source: https://github.com/rvagg/bl
@@ -973,13 +957,13 @@ bl@4.1.0
   Lockfile instances: 1
   Included files: LICENSE.md (4f9098bea971b28628b4c11a4b7bc56da2fbfa89a47eb91f144fd41834c9fa3a)
 
-bluebird@3.4.7
+bluebird@3.7.2
   License: MIT
   Source: https://github.com/petkaantonov/bluebird
   Evidence: collected
   Lockfile instances: 1
   Author: Petka Antonov <petka_antonov@hotmail.com> (http://github.com/petkaantonov/)
-  Included files: LICENSE (dd60fcdf99e045a54665f39fdb6b361e19459fa7335802201171b496ac2c54f1)
+  Included files: LICENSE (555383853c4c76c4043f03a851344e132db5ef963a59278e9102b7350f485d42)
 
 brace-expansion@1.1.21
   License: MIT
@@ -1013,14 +997,6 @@ buffer-image-size@0.6.4
   Author: netroy <aditya@netroy.in> (http://netroy.in/)
   Included files: LICENSE (e4e6e64cbe374c971b26219a12f84fa06e6b56a82d791033e80591784071aea5)
 
-buffer-indexof-polyfill@1.0.2
-  License: MIT
-  Source: https://github.com/sarosia/buffer-indexof-polyfill
-  Evidence: collected
-  Lockfile instances: 1
-  Author: https://github.com/sarosia
-  Included files: LICENSE (648f32f5fc297c72a01bae07c3d9942db13f4d35cbffe1ab406919d61b9d1f5d)
-
 buffer@5.7.1
   License: MIT
   Source: https://github.com/feross/buffer
@@ -1028,15 +1004,6 @@ buffer@5.7.1
   Lockfile instances: 1
   Author: Feross Aboukhadijeh <feross@feross.org> (https://feross.org)
   Included files: LICENSE (caf96060dc6de2af3adca29e7f50445b9ac26f860a8f646396a42e5d26cd9564)
-
-buffers@0.1.1
-  License: MIT
-  Source: http://github.com/substack/node-buffers
-  Evidence: collected
-  Lockfile instances: 1
-  License evidence: https://sources.debian.org/copyright/license/node-buffers/0.1.1-2/
-  Author: James Halliday <mail@substack.net> (http://substack.net)
-  Included files: none; package metadata or reviewed override is retained
 
 builder-util-runtime@9.7.0
   License: MIT
@@ -1053,14 +1020,6 @@ ccount@2.0.1
   Lockfile instances: 1
   Author: Titus Wormer <tituswormer@gmail.com> (https://wooorm.com)
   Included files: license (c37a32dd1cd44e7b68afdf88cb45eb2c4028574f7d894c720371d5688f73ef45)
-
-chainsaw@0.1.0
-  License: MIT/X11
-  Source: http://github.com/substack/node-chainsaw
-  Evidence: collected
-  Lockfile instances: 1
-  Author: James Halliday <mail@substack.net> (http://substack.net)
-  Included files: none; package metadata or reviewed override is retained
 
 character-entities-html4@2.1.0
   License: MIT
@@ -1577,7 +1536,7 @@ devlop@1.1.0
   Author: Titus Wormer <tituswormer@gmail.com> (https://wooorm.com)
   Included files: license (189cbd7c4b2289a2fae63d7038486b9a79a908d0230d28be2ac949f758e4c602)
 
-dompurify@3.4.17
+dompurify@3.5.2
   License: (MPL-2.0 OR Apache-2.0)
   Source: https://github.com/cure53/DOMPurify
   Evidence: collected
@@ -1610,14 +1569,6 @@ end-of-stream@1.4.5
   Author: Mathias Buus <mathiasbuus@gmail.com>
   Included files: LICENSE (3fe8d55a98dbf260eace67c00cf9bc53edb46234e840098a0b93df3096b97fb6)
 
-entities@6.0.1
-  License: BSD-2-Clause
-  Source: https://github.com/fb55/entities
-  Evidence: collected
-  Lockfile instances: 1
-  Author: Felix Boehm <me@feedic.com>
-  Included files: LICENSE (0e57eeaccc07eadeb2c7f720ab2601ef37e02fbc6a86cd6667caf7bf5c614de6)
-
 entities@7.0.1
   License: BSD-2-Clause
   Source: https://github.com/fb55/entities
@@ -1626,12 +1577,20 @@ entities@7.0.1
   Author: Felix Boehm <me@feedic.com>
   Included files: LICENSE (0e57eeaccc07eadeb2c7f720ab2601ef37e02fbc6a86cd6667caf7bf5c614de6)
 
-es-toolkit@1.49.0
+entities@9.0.0
+  License: BSD-2-Clause
+  Source: https://github.com/fb55/entities
+  Evidence: collected
+  Lockfile instances: 1
+  Author: Felix Boehm <me@feedic.com>
+  Included files: LICENSE (0e57eeaccc07eadeb2c7f720ab2601ef37e02fbc6a86cd6667caf7bf5c614de6)
+
+es-toolkit@1.54.0
   License: MIT
   Source: https://github.com/toss/es-toolkit
   Evidence: collected
   Lockfile instances: 1
-  Included files: LICENSE (02f3b7dba54e1b4236395ae6d31d9abe56c264a30a9be5c82c8bf36f95cb1ccd)
+  Included files: LICENSE (02f3b7dba54e1b4236395ae6d31d9abe56c264a30a9be5c82c8bf36f95cb1ccd), NOTICE (fbc4178c74242989f8d40f9a4e9c10ce969604c33699a94b1bfffd30cb2634d1)
 
 escape-string-regexp@5.0.0
   License: MIT
@@ -1729,6 +1688,14 @@ fs-extra@10.1.0
   Author: JP Richardson <jprichardson@gmail.com>
   Included files: LICENSE (4e27a715961c6af772df4dc5bf8fbfdf5ce58b64153681bfdb580e1707e1ce66)
 
+fs-extra@11.3.1
+  License: MIT
+  Source: https://github.com/jprichardson/node-fs-extra
+  Evidence: collected
+  Lockfile instances: 1
+  Author: JP Richardson <jprichardson@gmail.com>
+  Included files: LICENSE (7ecbbba20ed40708aa07d2ee036fd5217251d1d7ddd361fd9b3c1b134f9a2a00)
+
 fs.realpath@1.0.0
   License: ISC
   Source: https://github.com/isaacs/fs.realpath
@@ -1736,14 +1703,6 @@ fs.realpath@1.0.0
   Lockfile instances: 1
   Author: Isaac Z. Schlueter <i@izs.me> (http://blog.izs.me/)
   Included files: LICENSE (f3d11cfcc878ed0b0a5e5b3dfada22ef8b7bf07dbb230b0397ff38cd5adc1eb1)
-
-fstream@1.0.12
-  License: ISC
-  Source: https://github.com/npm/fstream
-  Evidence: collected
-  Lockfile instances: 1
-  Author: Isaac Z. Schlueter <i@izs.me> (http://blog.izs.me/)
-  Included files: LICENSE (0ae52fe329ccfd23fedbd688361bd0dedaf5cae3e3516eb2ad17831f2d8b347c)
 
 glob@7.2.3
   License: ISC
@@ -1792,13 +1751,13 @@ hast-util-from-html-isomorphic@2.0.0
   Author: Remco Haszing <remcohaszing@gmail.com>
   Included files: license (8af47eab821e755a7cde5ed95eb8f7edbeecaea18a9183911f1855616b646b32)
 
-hast-util-from-html@2.0.3
+hast-util-from-html@2.1.0
   License: MIT
   Source: syntax-tree/hast-util-from-html
   Evidence: collected
   Lockfile instances: 1
   Author: Titus Wormer <tituswormer@gmail.com> (https://wooorm.com)
-  Included files: license (8885adee5b78b990348487962651590b68873e9843cf377a8f7312080a15db57)
+  Included files: license (ea559213e0e927a249bd60f4f6a27d1a272fb5d38d2babbd723099c66a17c5af)
 
 hast-util-from-parse5@8.0.3
   License: MIT
@@ -2114,14 +2073,6 @@ linkifyjs@4.3.3
   Lockfile instances: 1
   Author: Nick Frasser (https://nfrasser.com)
   Included files: LICENSE (699b4f57c56807f6cfbb7a289a74dfe35aca402aa137fe20dcaa77a79cb89adb)
-
-listenercount@1.0.1
-  License: ISC
-  Source: https://github.com/jden/node-listenercount
-  Evidence: collected
-  Lockfile instances: 1
-  Author: jden <jason@denizac.org>
-  Included files: LICENSE.md (a0071c9694f9d2813c586364281e42132539bebe451e31c19bb03f180db1ef04)
 
 lodash-es@4.18.1
   License: MIT
@@ -2674,28 +2625,20 @@ minimatch@5.1.9
   Author: Isaac Z. Schlueter <i@izs.me> (http://blog.izs.me)
   Included files: LICENSE (5ca1040a186f709f87266e620a9c318ffebf80bb055aeecedbc8fcea2ba2feaf)
 
-minimist@1.2.8
-  License: MIT
-  Source: https://github.com/minimistjs/minimist
-  Evidence: collected
-  Lockfile instances: 1
-  Author: James Halliday <mail@substack.net> (http://substack.net)
-  Included files: LICENSE (2cd23e64d69941c70a6a6a42ee2e4b3249bb9f071380a6e68709f5c6efd9d96a)
-
-mkdirp@0.5.6
-  License: MIT
-  Source: https://github.com/substack/node-mkdirp
-  Evidence: collected
-  Lockfile instances: 1
-  Author: James Halliday <mail@substack.net> (http://substack.net)
-  Included files: LICENSE (bda3aa73b62615eff69425999ccf205b05db83c38914db66a8ad790037bcbb30)
-
 ms@2.1.3
   License: MIT
   Source: vercel/ms
   Evidence: collected
   Lockfile instances: 1
   Included files: license.md (e91069c31b4e4daee9db0e946308531fe585f091b655bb68fee44a83830ab9b6)
+
+node-int64@0.4.0
+  License: MIT
+  Source: https://github.com/broofa/node-int64
+  Evidence: collected
+  Lockfile instances: 1
+  Author: Robert Kieffer <robert@broofa.com>
+  Included files: LICENSE (6d5147568ce6bd95113ba84c6621aac2e3dbee52fca5b22bcacaa8176ba59e78)
 
 normalize-path@3.0.0
   License: MIT
@@ -2752,7 +2695,7 @@ parse-entities@4.0.2
   Author: Titus Wormer <tituswormer@gmail.com> (https://wooorm.com)
   Included files: license (c74f9c5a522f5929f11d6de847a4af6e025b18ee22f00e917d60391cc78864ad)
 
-parse5@7.3.0
+parse5@8.1.1
   License: MIT
   Source: https://github.com/inikulin/parse5
   Evidence: collected
@@ -3067,14 +3010,6 @@ reselect@5.1.1
   Lockfile instances: 1
   Included files: LICENSE (a8eee3fe035db1c5332ce3cdb696656a962e4e6e70d09c069649893edefcf2f7)
 
-rimraf@2.7.1
-  License: ISC
-  Source: https://github.com/isaacs/rimraf
-  Evidence: collected
-  Lockfile instances: 1
-  Author: Isaac Z. Schlueter <i@izs.me> (http://blog.izs.me/)
-  Included files: LICENSE (0ae52fe329ccfd23fedbd688361bd0dedaf5cae3e3516eb2ad17831f2d8b347c)
-
 robust-predicates@3.0.2
   License: Unlicense
   Source: https://github.com/mourner/robust-predicates
@@ -3146,7 +3081,7 @@ scheduler@0.26.0
   Lockfile instances: 1
   Included files: LICENSE (cf9b17822d1fcd4ff32ccbe14183386fb3adf6f2ff92dc184130823f7fc28173)
 
-semver@7.7.4
+semver@7.8.6
   License: ISC
   Source: https://github.com/npm/node-semver
   Evidence: collected
@@ -3281,14 +3216,6 @@ tmp@0.2.7
   Author: KARASZI István <github@spam.raszi.hu>
   Included files: LICENSE (6b4061e1d5efce6efff6875e1f9642a4dcfe29d8e240b294dd2ad223c5a46a08)
 
-traverse@0.3.9
-  License: MIT/X11
-  Source: http://github.com/substack/js-traverse
-  Evidence: collected
-  Lockfile instances: 1
-  Author: James Halliday
-  Included files: LICENSE (b335d09b74cc40dff37b5fa91c2ed52823c1af146bb86c23c791902baae06b8c)
-
 trim-lines@3.0.1
   License: MIT
   Source: wooorm/trim-lines
@@ -3400,12 +3327,12 @@ universalify@2.0.1
   Author: Ryan Zimmerman <opensrc@ryanzim.com>
   Included files: LICENSE (3a2b08f41ac1da5c53d0649e9744b05d6f82dbf5f73080b9d145b568eaae7e2c)
 
-unzipper@0.10.14
+unzipper@0.12.5
   License: MIT
   Source: https://github.com/ZJONSSON/node-unzipper
   Evidence: collected
   Lockfile instances: 1
-  Author: Evan Oxfeld <eoxfeld@gmail.com>
+  Author: Ziggy Jonsson <ziggy.jonsson.nyc@gmail.com>
   Included files: LICENSE (b9e9abeaf8b92573dc28915d4948dbce30d55b30c688d109898b35e6105c4215)
 
 use-sync-external-store@1.6.0
@@ -3509,7 +3436,7 @@ wrappy@1.0.2
   Author: Isaac Z. Schlueter <i@izs.me> (http://blog.izs.me/)
   Included files: LICENSE (0ae52fe329ccfd23fedbd688361bd0dedaf5cae3e3516eb2ad17831f2d8b347c)
 
-ws@8.21.0
+ws@8.23.4
   License: MIT
   Source: https://github.com/websockets/ws
   Evidence: collected
@@ -6320,6 +6247,31 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 --------------------------------------------------------------------------------
+Text SHA-256: 555383853c4c76c4043f03a851344e132db5ef963a59278e9102b7350f485d42
+--------------------------------------------------------------------------------
+The MIT License (MIT)
+
+Copyright (c) 2013-2018 Petka Antonov
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.  IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+--------------------------------------------------------------------------------
 Text SHA-256: 586409690da31408c8348e6acb0bdbabdf4611308778edfc6210eb09492f23a1
 --------------------------------------------------------------------------------
 Copyright 2010-2020 Mike Bostock
@@ -7108,31 +7060,6 @@ copy of the Program in return for a fee.
                      END OF TERMS AND CONDITIONS
 
 --------------------------------------------------------------------------------
-Text SHA-256: 648f32f5fc297c72a01bae07c3d9942db13f4d35cbffe1ab406919d61b9d1f5d
---------------------------------------------------------------------------------
-The MIT License (MIT)
-
-Copyright (c) 2015 Sarosia
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-
---------------------------------------------------------------------------------
 Text SHA-256: 64bfee3981d999e070d43441284b6dfdfe23bac67c3c7f242868bf3cd86d350a
 --------------------------------------------------------------------------------
 The MIT License (MIT)
@@ -7424,6 +7351,29 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
   [1]: http://eligrey.com
+
+--------------------------------------------------------------------------------
+Text SHA-256: 6d5147568ce6bd95113ba84c6621aac2e3dbee52fca5b22bcacaa8176ba59e78
+--------------------------------------------------------------------------------
+Copyright (c) 2014 Robert Kieffer
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 Text SHA-256: 6dfc8a41d27c6bfd01a963b61461f22060aa32909f1c0eda6863755cc3aea9a0
@@ -7727,6 +7677,25 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 --------------------------------------------------------------------------------
+Text SHA-256: 7ecbbba20ed40708aa07d2ee036fd5217251d1d7ddd361fd9b3c1b134f9a2a00
+--------------------------------------------------------------------------------
+(The MIT License)
+
+Copyright (c) 2011-2024 JP Richardson
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files
+(the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify,
+ merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS
+OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+--------------------------------------------------------------------------------
 Text SHA-256: 86200ce4e92d9a22c41c8647a55f7a5fddff304ff89b4d36ecc699ed8c123d2c
 --------------------------------------------------------------------------------
 Copyright (c) 2012 Niklas von Hertzen
@@ -7776,32 +7745,6 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
---------------------------------------------------------------------------------
-Text SHA-256: 8885adee5b78b990348487962651590b68873e9843cf377a8f7312080a15db57
---------------------------------------------------------------------------------
-(The MIT License)
-
-Copyright (c) 2022 Titus Wormer <tituswormer@gmail.com>
-
-Permission is hereby granted, free of charge, to any person obtaining
-a copy of this software and associated documentation files (the
-'Software'), to deal in the Software without restriction, including
-without limitation the rights to use, copy, modify, merge, publish,
-distribute, sublicense, and/or sell copies of the Software, and to
-permit persons to whom the Software is furnished to do so, subject to
-the following conditions:
-
-The above copyright notice and this permission notice shall be
-included in all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND,
-EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
-IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
-TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
-SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 Text SHA-256: 8af47eab821e755a7cde5ed95eb8f7edbeecaea18a9183911f1855616b646b32
@@ -8620,15 +8563,6 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 
 --------------------------------------------------------------------------------
-Text SHA-256: a0071c9694f9d2813c586364281e42132539bebe451e31c19bb03f180db1ef04
---------------------------------------------------------------------------------
-Copyright (c) MMXV jden <jason@denizac.org>
-
-Permission to use, copy, modify, and/or distribute this software for any purpose with or without fee is hereby granted, provided that the above copyright notice and this permission notice appear in all copies.
-
-THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
-
---------------------------------------------------------------------------------
 Text SHA-256: a1563f431b1fa6bd1430c424d3e79247887f16bb66855dbf8b99c01047ed9f28
 --------------------------------------------------------------------------------
 (The MIT license)
@@ -8881,34 +8815,6 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 --------------------------------------------------------------------------------
-Text SHA-256: b335d09b74cc40dff37b5fa91c2ed52823c1af146bb86c23c791902baae06b8c
---------------------------------------------------------------------------------
-Copyright 2010 James Halliday (mail@substack.net)
-
-This project is free software released under the MIT/X11 license:
-http://www.opensource.org/licenses/mit-license.php
-
-Copyright 2010 James Halliday (mail@substack.net)
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in
-all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
-THE SOFTWARE.
-
---------------------------------------------------------------------------------
 Text SHA-256: b418be76101cb0b026e905128d1f30c0a73c74f936f0df81892aba33a4c96444
 --------------------------------------------------------------------------------
 (ISC License)
@@ -9012,31 +8918,6 @@ Text SHA-256: bd470a9114ffb0c125553667203e65dce3ed50a339a3f5c43de24e225c040b7a
 (The MIT License)
 
 Copyright (C) 2011-2015 by Vitaly Puzrin
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in
-all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
-THE SOFTWARE.
-
---------------------------------------------------------------------------------
-Text SHA-256: bda3aa73b62615eff69425999ccf205b05db83c38914db66a8ad790037bcbb30
---------------------------------------------------------------------------------
-Copyright 2010 James Halliday (mail@substack.net)
-
-This project is free software released under the MIT/X11 license:
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -9603,31 +9484,6 @@ Copyright (C) 2013-present  SheetJS
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.
-
---------------------------------------------------------------------------------
-Text SHA-256: dd60fcdf99e045a54665f39fdb6b361e19459fa7335802201171b496ac2c54f1
---------------------------------------------------------------------------------
-The MIT License (MIT)
-
-Copyright (c) 2013-2015 Petka Antonov
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in
-all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.  IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
-THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 Text SHA-256: dd923de9769808b2820f68a2ea9d90b62d9348709e13ee95c234e4acc6d3ee09
@@ -10264,6 +10120,49 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+--------------------------------------------------------------------------------
+Text SHA-256: fbc4178c74242989f8d40f9a4e9c10ce969604c33699a94b1bfffd30cb2634d1
+--------------------------------------------------------------------------------
+es-toolkit
+
+Parts of the test suite and compatibility layer in es-toolkit/compat are
+derived from Lodash (https://github.com/lodash/lodash).
+
+Lodash copyright notice and MIT permission notice:
+
+Copyright OpenJS Foundation and other contributors <https://openjsf.org/>
+
+Based on Underscore.js, copyright Jeremy Ashkenas,
+DocumentCloud and Investigative Reporters & Editors <http://underscorejs.org/>
+
+This software consists of voluntary contributions made by many
+individuals. For exact contribution history, see the revision history
+available at https://github.com/lodash/lodash
+
+The following license applies to all parts of this software except as
+documented below:
+
+====
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 Text SHA-256: fe64958bfaef10b1c9628b4ee9f1c48170b0219bd4b2a7ef4a0c41aebd920c9e

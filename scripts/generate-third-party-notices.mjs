@@ -43,14 +43,6 @@ const ownerControlledPackages = new Map([
 ]);
 const licenseOverrides = new Map([
   [
-    "buffers@0.1.1",
-    {
-      license: "MIT",
-      evidence:
-        "https://sources.debian.org/copyright/license/node-buffers/0.1.1-2/"
-    }
-  ],
-  [
     "jstat@1.9.6",
     {
       license: "MIT",
@@ -67,7 +59,7 @@ const licenseOverrides = new Map([
   ]
 ]);
 const licenseSelections = new Map([
-  ["dompurify@3.4.17", "Apache-2.0"],
+  ["dompurify@3.5.2", "Apache-2.0"],
   ["jszip@3.10.1", "MIT"]
 ]);
 

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "auditScope": "production",
-  "lockfileSha256": "e4a08b73dc5b9fffb5f3c6e6056012baa470c6fe22a8e552d4c6b3072ee0ea55",
+  "lockfileSha256": "5b0864f48d2f0443b49f96e859eb6fe17612bbd7a0ba1ec193091a81f0160ed2",
   "policy": {
     "expiresOn": null,
     "allowedHigh": []
